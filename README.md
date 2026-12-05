@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 [![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=RedTeaDev)](https://github.com/anuraghazra/github-readme-stats)
 !-->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C835%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C835%20hrs%2028%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C667%20hrs%2056%20mins-blue?style=flat)
 
@@ -75,23 +75,23 @@ Sunday                   1059 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    73 hrs 30 mins      █████████████████████░░░░   83.32 % 
-Go                       4 hrs 54 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-TypeScript               4 hrs               █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
-Image (png)              2 hrs 55 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
-Markdown                 1 hr 3 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+Other                    62 hrs 1 min        ████████████████████░░░░░   81.90 % 
+Go                       4 hrs 26 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.86 % 
+TypeScript               3 hrs 55 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
+Image (png)              2 hrs 52 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
+Markdown                 58 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
 
 🔥 Editors: 
-Pi                       85 hrs 44 mins      ████████████████████████░   97.18 % 
-Antigravity CLI          2 hrs 29 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
+Pi                       73 hrs 13 mins      ████████████████████████░   96.71 % 
+Antigravity CLI          2 hrs 29 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 29 mins (2.82%)
+⏱ AI Coding Time: 2 hrs 29 mins (3.29%)
 
-✍️ 0 lines written by AI, 11,798 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 5,962 lines written by hand (0.0% AI-written)
 
 🔤 11,075 Input Tokens, 246 Output Tokens
 
@@ -122,7 +122,7 @@ Go                       4 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 20:40:01 UTC
+ Last Updated on 05/12/2026 07:10:12 UTC
 <!--END_SECTION:waka-->
 
 
