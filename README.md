@@ -34,7 +34,7 @@ Here are some ideas to get you started:
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C667%20hrs%2056%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.76%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.80%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -48,6 +48,66 @@ Here are some ideas to get you started:
  > 
 > 🔑 26 Private Repositories 
  > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                1628 commits        █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
+🌆 Daytime                1724 commits        █████░░░░░░░░░░░░░░░░░░░░   21.64 % 
+🌃 Evening                1838 commits        ██████░░░░░░░░░░░░░░░░░░░   23.07 % 
+🌙 Night                  2777 commits        █████████░░░░░░░░░░░░░░░░   34.86 % 
+```
+📅 **I'm Most Productive on Tuesday** 
+
+```text
+Monday                   1178 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
+Tuesday                  1518 commits        █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
+Wednesday                1059 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
+Thursday                 979 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
+Friday                   1017 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.77 % 
+Saturday                 1166 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
+Sunday                   1050 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Shanghai
+
+💬 Programming Languages: 
+Other                    57 hrs 26 mins      █████████████████████░░░░   84.59 % 
+Go                       4 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
+TypeScript               3 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
+Markdown                 51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+JSON                     16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+
+🔥 Editors: 
+Pi                       65 hrs 25 mins      ████████████████████████░   96.34 % 
+Antigravity CLI          2 hrs 29 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 2 hrs 29 mins (3.66%)
+
+✍️ 0 lines written by AI, 6,924 lines written by hand (0.0% AI-written)
+
+🔤 11,075 Input Tokens, 246 Output Tokens
+
+💵 $0.02 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 1 AI Prompts
+
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 16 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+```
+
 **I Mostly Code in TypeScript** 
 
 ```text
@@ -61,7 +121,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 06:59:24 UTC
+ Last Updated on 06/12/2026 20:16:06 UTC
 <!--END_SECTION:waka-->
 
 
