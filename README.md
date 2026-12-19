@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 [![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=RedTeaDev)](https://github.com/anuraghazra/github-readme-stats)
 !-->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C848%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C850%20hrs%202%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C667%20hrs%2056%20mins-blue?style=flat)
 
@@ -75,15 +75,15 @@ Sunday                   1209 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    67 hrs 3 mins       ██████████████████████░░░   87.24 % 
-TypeScript               2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
-Go                       2 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
-Type Language            2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
-Markdown                 1 hr 5 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+Other                    65 hrs 44 mins      █████████████████████░░░░   85.33 % 
+Type Language            2 hrs 52 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
+Go                       2 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
+TypeScript               2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
+Markdown                 2 hrs 2 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
 
 🔥 Editors: 
-Pi                       74 hrs 53 mins      ████████████████████████░   97.44 % 
-VS Code                  1 hr 58 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+Pi                       74 hrs 22 mins      ████████████████████████░   96.55 % 
+VS Code                  2 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -105,7 +105,7 @@ JavaScript               5 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 21:51:18 UTC
+ Last Updated on 19/12/2026 04:46:33 UTC
 <!--END_SECTION:waka-->
 
 
