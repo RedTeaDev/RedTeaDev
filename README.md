@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 [![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=RedTeaDev)](https://github.com/anuraghazra/github-readme-stats)
 !-->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C857%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C859%20hrs%2011%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C667%20hrs%2056%20mins-blue?style=flat)
 
@@ -75,15 +75,15 @@ Sunday                   1440 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    67 hrs 47 mins      ██████████████████████░░░   87.69 % 
-Image (jpeg)             2 hrs 58 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
-Markdown                 1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
-TypeScript               59 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
-Type Language            46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
+Other                    72 hrs 46 mins      ██████████████████████░░░   86.68 % 
+Image (jpeg)             2 hrs 58 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
+Markdown                 1 hr 40 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+Image (png)              1 hr 24 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
+TypeScript               1 hr 11 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
 
 🔥 Editors: 
-Pi                       76 hrs 37 mins      █████████████████████████   99.11 % 
-VS Code                  41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+Pi                       83 hrs 16 mins      █████████████████████████   99.18 % 
+VS Code                  41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -105,7 +105,7 @@ JavaScript               5 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 22:43:32 UTC
+ Last Updated on 25/12/2026 05:33:47 UTC
 <!--END_SECTION:waka-->
 
 
