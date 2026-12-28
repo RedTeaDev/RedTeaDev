@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 [![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=RedTeaDev)](https://github.com/anuraghazra/github-readme-stats)
 !-->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C861%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C863%20hrs%2021%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C667%20hrs%2056%20mins-blue?style=flat)
 
@@ -75,14 +75,14 @@ Sunday                   1421 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    74 hrs 31 mins      ██████████████████████░░░   88.16 % 
-Image (jpeg)             2 hrs 59 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
-Image (png)              1 hr 57 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
-TypeScript               1 hr 16 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
-Markdown                 49 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+Other                    74 hrs 6 mins       ██████████████████████░░░   87.54 % 
+Image (jpeg)             2 hrs 55 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+Image (png)              1 hr 52 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
+TypeScript               1 hr 7 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+Go                       1 hr 3 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
 
 🔥 Editors: 
-Pi                       84 hrs 32 mins      █████████████████████████   100.00 % 
+Pi                       84 hrs 39 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -104,7 +104,7 @@ JavaScript               5 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 22:04:23 UTC
+ Last Updated on 28/12/2026 05:48:37 UTC
 <!--END_SECTION:waka-->
 
 
